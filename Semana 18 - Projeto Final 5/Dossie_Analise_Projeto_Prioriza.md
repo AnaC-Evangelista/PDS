@@ -38,8 +38,8 @@ Um aplicativo simples para organizar as tarefas do dia a dia, que usa **Intelig�
 * **US-06:** Como um `usuário`, eu quero `escolher quais sugestões da IA desejo aplicar` para que `eu tenha o controle total sobre a minha própria rotina`.
 
 ### 2.2. Diagrama de Casos de Uso (UML)
-![Diagrama De Casos de Uso] (Dossie_Analise_Projeto_Prioriza.md
-2.2 - Diagrama de Casos de Uso (UML).png)
+![Diagrama de Casos de Uso (UML)](<2.2 - Diagrama de Casos de Uso (UML).png>)
+
 
 ### 2.3. Descrição Textual dos 2 Casos de Uso Mais Importantes
 
