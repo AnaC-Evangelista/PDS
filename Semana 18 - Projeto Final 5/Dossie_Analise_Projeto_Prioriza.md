@@ -85,6 +85,7 @@ Um aplicativo simples para organizar as tarefas do dia a dia, que usa **Intelig�
 
 ### 3.1. Estrutura e Encapsulamento
 Todos os **atributos são privados (`-`)** para proteger os dados, e os **métodos são públicos (`+`)** para permitir a comunicação segura entre as classes.
+![Diagrama de Classes](<3.1 - Diagrama de Classes.png>)
 
 
 ---
@@ -92,12 +93,13 @@ Todos os **atributos são privados (`-`)** para proteger os dados, e os **métod
 ## Parte 4: Sequência e Estados (Semana 4)
 
 ### 4.1. Diagrama de Sequência: Solicitar Análise Inteligente (IA)
-
+![Caso de Uso: Solicitar Análise Inteligente (IA)](<4.1. Caso de Uso Solicitar Análise Inteligente (IA).png>)
 
 ### 4.2. Diagrama de Sequência: Criar Nova Tarefa
-
+![Caso de Uso: Gerenciar Tarefas](<4.2. Caso de Uso Gerenciar Tarefas.png>)
 
 ### 4.3. Diagrama de Estados: Classe `Tarefa`
+![Diagrama UML de Estados](<4.3 Diagrama UML de Estados.png>)
 
 ---
 
@@ -121,3 +123,5 @@ O diagrama de implantação mostra a infraestrutura física e em nuvem onde cada
 * **Servidor de Aplicação na Nuvem:** Hospeda a API principal do sistema (autenticação, regras de tarefas e comunicação com a IA).
 * **Servidor de Banco de Dados na Nuvem:** Guarda de forma segura e persistente os dados dos usuários e suas listas de tarefas.
 * **Nuvem do Provedor de IA:** Infraestrutura externa (como OpenAI / Gemini) acessada via internet apenas quando o usuário solicita uma análise inteligente.
+
+![Diagrama de Implantação](<5.2. Diagrama de Implantação-2026-11-11-174217.png>)
